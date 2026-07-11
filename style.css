@@ -1,0 +1,39 @@
+﻿body{
+  font-family: Roboto, sans-serif;
+}
+#first{
+  margin-left:265px;
+}
+#second{
+  font-size:25px;
+  text-align:center;
+  margin-top:50px;
+}
+#start{
+  font-size:20px;
+  margin-left:300px;
+  margin-top:60px;
+  width:95px;
+}
+#stop{
+  font-size:20px;
+  margin-left:310px;
+  width:95px;
+}
+#second{
+    animation: magic 3.5s ease-in-out infinite;
+}
+@keyframes magic{
+  0%{
+        transform: translateX(-10px);
+        opacity: 0;
+   }
+  50%{
+        transform: translateX(10px);
+        opacity: 1;
+   }
+   100%{
+        transform: translateX(-10px);
+        opacity: 0;
+    }
+}
